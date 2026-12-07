@@ -14,7 +14,7 @@ viktor=# SELECT * FROM about_me;
 --------+--------------------------------------------------+-----------------------------
  Viktor | BSc Software Engineering, AltSTU                 | PostgreSQL internals, C, C++
         |   (diploma with honours, straight A's)           | systems programming
-        | MSc Software Engineering, AltSTU (in progress)   |
+        | MSc Software Engineering, AltSTU (in progress)   | backend (Java, Spring)
 (1 row)
 ```
 
@@ -29,7 +29,7 @@ Reach me: [Telegram](https://t.me/VictorNagibator) · [Email](mailto:vityadonsko
 ## Tech stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,postgres,linux,bash,git,githubactions,python&perline=9" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,postgres,java,spring,linux,bash,git,githubactions,python&perline=10" alt="Tech stack" />
 </p>
 
 ---
@@ -56,6 +56,19 @@ A PostgreSQL extension in **C** with a companion **Go CLI**. Verifies that a rep
 SELECT pg_table_logical_checksum('public.orders'::regclass);
 ```
 
+### [nightjar](https://github.com/VictorNagibator/nightjar)
+
+[![CI](https://github.com/VictorNagibator/nightjar/actions/workflows/ci.yml/badge.svg)](https://github.com/VictorNagibator/nightjar/actions/workflows/ci.yml)
+
+Uptime monitoring for websites and APIs in **Java 25 / Spring Boot 4.1**: scheduled HTTP checks, incidents with Telegram alerts, public status pages with 90 days of uptime.
+
+- Checker services take work from **Kafka**; web instances scale out with no coordinator
+- Safe to open to strangers: SSRF protection, rate limits, confirmed emails
+- Spring Modulith boundary tests, Testcontainers, Prometheus + Grafana dashboard
+- `docker compose --profile app up` and it's running
+
+<img src="https://raw.githubusercontent.com/VictorNagibator/nightjar/main/docs/screenshots/monitors.png" alt="Nightjar: monitor list" width="100%" />
+
 ### [pg_achievements](https://github.com/VictorNagibator/pg_achievements)
 
 Gamified achievements for PostgreSQL users, written in **C**. Unlock bronze, silver, gold and platinum for things like running `EXPLAIN ANALYZE` (or daring an `UPDATE` without `WHERE`), with `psql` notifications and a leaderboard.
@@ -64,21 +77,23 @@ Gamified achievements for PostgreSQL users, written in **C**. Unlock bronze, sil
 
 A PostgreSQL extension in **C** for scheduling and running SQL and shell jobs right inside the database.
 
+### [pg_someone](https://github.com/VictorNagibator/pg_someone)
+
+*There is someone else in your database.* A strange, slightly frightening extension in **C**: it whispers through `NOTICE`s, counts how often you come back to a table, asks questions and remembers your answers, and never forgets the tables you dropped.
+
+```text
+postgres=# SELECT 1;
+NOTICE:  what would happen if public.orders_old disappeared?
+HINT:  answer in a comment: /* ... */
+```
+
 ---
 
 ## GitHub activity
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=VictorNagibator&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="Contribution streak" />
-</div>
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VictorNagibator/VictorNagibator/output/github-snake-dark.svg" />
     <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/VictorNagibator/VictorNagibator/output/github-snake.svg" />
   </picture>
-</div>
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=VictorNagibator&theme=github-compact&hide_border=true&area=true&color=336791&line=336791&point=336791" alt="Contribution graph" />
 </div>
