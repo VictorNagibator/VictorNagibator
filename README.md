@@ -29,7 +29,7 @@ Reach me: [Telegram](https://t.me/VictorNagibator) · [Email](mailto:vityadonsko
 ## Tech stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,postgres,java,spring,linux,bash,git,githubactions,python&perline=10" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,postgres,java,spring,python,linux,bash,git,githubactions&perline=10" alt="Tech stack" />
 </p>
 
 ---
