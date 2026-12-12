@@ -24,6 +24,10 @@ viktor=# SELECT * FROM about_me;
 
 Reach me: [Telegram](https://t.me/VictorNagibator) · [Email](mailto:vityadonskoy2004@gmail.com) · [LinkedIn](https://www.linkedin.com/in/viktor-donskoi-a7b017428)
 
+Me in CodeWars :)
+
+![image](https://www.codewars.com/users/V1ctorNagibator/badges/small?theme=light)
+
 ---
 
 ## Tech stack
