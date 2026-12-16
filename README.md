@@ -11,10 +11,10 @@ viktor=# SELECT * FROM about_me;
 ```
 ```text
  name   | education                                        | focus
---------+--------------------------------------------------+-----------------------------
+--------+--------------------------------------------------+-------------------------------
  Viktor | BSc Software Engineering, AltSTU                 | PostgreSQL internals, C, C++
         |   (diploma with honours, straight A's)           | systems programming
-        | MSc Software Engineering, AltSTU (in progress)   | backend (Java, Spring)
+        | MSc Software Engineering, AltSTU (in progress)   | backend (Java, Spring, Python)
 (1 row)
 ```
 
@@ -68,6 +68,24 @@ Uptime monitoring for websites and APIs in **Java 25 / Spring Boot 4.1**: schedu
 - `docker compose --profile app up` and it's running
 
 <img src="https://raw.githubusercontent.com/VictorNagibator/nightjar/main/docs/screenshots/monitors.png" alt="Nightjar: monitor list" width="100%" />
+
+### [throttlr](https://github.com/VictorNagibator/throttlr)
+
+[![PyPI](https://img.shields.io/pypi/v/throttlr)](https://pypi.org/project/throttlr/)
+[![CI](https://github.com/VictorNagibator/throttlr/actions/workflows/ci.yml/badge.svg)](https://github.com/VictorNagibator/throttlr/actions/workflows/ci.yml)
+[![Typed](https://img.shields.io/badge/typing-mypy%20strict-informational)](https://mypy.readthedocs.io/)
+
+Async-first distributed rate limiting for **Python** services and LLM-era APIs.
+
+- **Atomic compound limits**: `10/second; 1000/day` checked and consumed all-or-nothing in one Redis round-trip (Lua)
+- **Cost reservations** for LLM APIs: reserve an estimated token count, then `commit(actual)`
+- **Shadow mode** to measure new limits before enforcing them; fail-open/fail-closed with a circuit breaker
+- Five algorithms incl. GCRA, FastAPI/Flask/Django integrations, Prometheus and OpenTelemetry metrics
+- Zero required dependencies, `mypy --strict`, published on PyPI with [online docs](https://victornagibator.github.io/throttlr/)
+
+```python
+result = await limiter.hit("user:42", "10/second; 1000/day")
+```
 
 ### [pg_achievements](https://github.com/VictorNagibator/pg_achievements)
 
